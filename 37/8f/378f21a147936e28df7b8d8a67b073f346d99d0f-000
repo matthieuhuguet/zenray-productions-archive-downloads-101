@@ -1,0 +1,53 @@
+{
+  "canvas": {
+    "width": 1672,
+    "height": 941
+  },
+  "background": "assets/background-02-enhanced-combat-clean.png",
+  "template_id": "single_center",
+  "primary_text": "ENHANCED COMBAT",
+  "secondary_text": "",
+  "primary": {
+    "font_url": "file:///Users/zenray/Library/Fonts/AnthropicSerif-Regular.ttf",
+    "font_family": "AnthropicSerif",
+    "font_size": 42,
+    "font_weight": 400,
+    "letter_spacing": 10.8,
+    "anchor_x": 836,
+    "baseline_y": 503,
+    "color": "#f0ede5",
+    "shadow": "0 1px 2px rgba(0,0,0,0.46)"
+  },
+  "secondary": null,
+  "photo": {
+    "vignette": 0,
+    "selective": [
+      {"hue": 0, "saturation": 0, "luminance": 0},
+      {"hue": 0, "saturation": 0, "luminance": 0},
+      {"hue": 0, "saturation": 0, "luminance": 0},
+      {"hue": 0, "saturation": 0, "luminance": 0},
+      {"hue": 0, "saturation": 0, "luminance": 0},
+      {"hue": 0, "saturation": 0, "luminance": 0}
+    ],
+    "levels": {
+      "inputBlack": 0,
+      "midtone": 50,
+      "inputWhite": 100,
+      "outputBlack": 0,
+      "outputWhite": 100
+    },
+    "blackAndWhite": 0,
+    "saturation": 0,
+    "vibrance": 0,
+    "brilliance": 0,
+    "exposure": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "brightness": 0,
+    "contrast": 0,
+    "blackPoint": 0,
+    "filter": "Original",
+    "filterStrength": 100
+  },
+  "output": "out/template-previews/generated-template.png"
+}
